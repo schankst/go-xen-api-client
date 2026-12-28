@@ -433,6 +433,7 @@ const (
 	ErrPoolJoiningHostMustOnlyHavePhysicalPIFs             ErrorCode = "POOL_JOINING_HOST_MUST_ONLY_HAVE_PHYSICAL_PIFS"
 	ErrPoolJoiningHostManagementVLANDoesNotMatch           ErrorCode = "POOL_JOINING_HOST_MANAGEMENT_VLAN_DOES_NOT_MATCH"
 	ErrPoolJoiningHostHasNonManagementVLANs                ErrorCode = "POOL_JOINING_HOST_HAS_NON_MANAGEMENT_VLANS"
+	ErrPoolJoiningHostClusterVLANHasVIFs                   ErrorCode = "POOL_JOINING_HOST_CLUSTER_VLAN_HAS_VIFS"
 	ErrPoolJoiningHostHasBonds                             ErrorCode = "POOL_JOINING_HOST_HAS_BONDS"
 	ErrPoolJoiningHostHasTunnels                           ErrorCode = "POOL_JOINING_HOST_HAS_TUNNELS"
 	ErrPoolJoiningHostHasNetworkSRIOVs                     ErrorCode = "POOL_JOINING_HOST_HAS_NETWORK_SRIOVS"
